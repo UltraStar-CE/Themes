@@ -1,7 +1,7 @@
 # Christmas skin artwork
 
 Select **Modern** as the theme and **Christmas** as the skin in Options > Themes.
-The recommended color is Green. The skin uses Modern's layouts and controls.
+The recommended color is Teal. The skin uses Modern's layouts and controls.
 
 `christmas-night.jpg` was generated for USCE on 2026-12-04 with the built-in
 OpenAI image generation tool. It was generated from text alone and exported
