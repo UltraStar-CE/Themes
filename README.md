@@ -25,6 +25,9 @@ Relocated unchanged from dgruss's May 20, 2026 USCE theme commit; see
 
 The collection also includes Modern, Deluxe, Neon, WorldPartyArgon, WorldPartyNeon, Candy, Classic, Temptation, and Verdure.
 
+Modern has optional [Halloween](Halloween/README.md) and
+[Christmas](Christmas/PROVENANCE.md) skins. Select them in Options > Themes.
+
 ## Installing
 
 Copy this repository's contents into the `themes` directory of a USCE installation.

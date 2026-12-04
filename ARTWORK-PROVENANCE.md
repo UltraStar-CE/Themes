@@ -33,6 +33,8 @@ including archives and bundles that ship only a subset of the collection.
   from the procedural textures in this collection. Its skin inherits Modern.
 - [Halloween's source note](Halloween/README.md) identifies its generated
   background and avatars. Its inherited Modern assets use the Modern notices.
+- [Christmas's source note](Christmas/PROVENANCE.md) records its original
+  background, generation prompt and license. The skin inherits Modern.
 
 ## Evidence still needed
 
