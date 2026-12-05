@@ -10,6 +10,7 @@ including archives and bundles that ship only a subset of the collection.
 | Scope | Source and accompanying files |
 | --- | --- |
 | Clarity theme definition, skin and original Clarity textures | [Clarity's source note](Clarity/PROVENANCE.md) and [copy of the pinned USCE license text](Clarity/LICENSE). Modern assets used through inheritance have their own source notices. |
+| Clean theme definition, skins and procedurally generated textures | [Clean's source note](Clean/PROVENANCE.md), [texture generator](Clean/source/generate.py) and [GPL license text](Clean/LICENSE). Modern assets used through inheritance have their own source notices. |
 | Karaoke theme definition and original generated layout artwork | [Pinned Karaoke source and artwork generator](https://github.com/3Ryuusei3/USDX/tree/82668398840dc06d1c30ba82ab13090385ff14c0/tools/theme-karaoke), [credits](Karaoke/CREDITS.txt) and [GPL license text](Karaoke/LICENSE). Bundled fonts retain their own licenses. |
 | Karaoke and Midnight Inter fonts | [Inter](https://github.com/rsms/inter), SIL OFL 1.1. The font files report build `4.001;git-9221beed3`. Notices are installed with [Karaoke](Karaoke/fonts/Inter/LICENSE.txt) and [Midnight](Midnight/fonts/Inter/LICENSE.txt). |
 | Karaoke JetBrains Mono fonts | [JetBrains Mono 2.304](https://github.com/JetBrains/JetBrainsMono/tree/v2.304), SIL OFL 1.1. [Bundled OFL text and copyright](Karaoke/fonts/JetBrainsMono/OFL.txt). |

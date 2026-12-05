@@ -9,6 +9,7 @@ designs. For terms and sources for individual assets, see
 | --- | --- |
 | Candy | Tamaki, credited in [Candy.ini](Candy.ini). |
 | Clarity | Daniel Gruss, see the [USCE source and inherited artwork credits](Clarity/PROVENANCE.md). |
+| Clean | Bypus, see [Clean's source note](Clean/PROVENANCE.md). |
 | Classic | MezzoX, credited in [Classic.ini](Classic.ini) and listed in the [SourceForge project roster](https://sourceforge.net/p/ultrastardx/_members/). |
 | Deluxe | UltraStar Deluxe Team, credited in [Deluxe.ini](Deluxe.ini). |
 | Halloween | USCE community, inspired by SimonDaniel21's skin. See the [Halloween source note](Halloween/README.md). |
