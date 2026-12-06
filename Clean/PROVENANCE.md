@@ -27,6 +27,7 @@ python3 Clean/source/generate.py
 | `[bg-main]*.jpg` | Backgrounds of the four skins: dark vertical gradient, two blurred color glows and fine grain. |
 | `[main]button*.png`, `[main]mainBar*.png`, `[main]selectbg*.png` | Rounded buttons and select slides, one texture per button size. |
 | `[main]songSelection*.png`, `[helper]*.png`, `[interface]*.png`, `[menu]popUpFG.png` | Song selection card, arrows and rows, popup panels and highlights. |
+| `[party]roundBG*.png` | Party round screen: round table, round title and description bar. |
 | `[special]bar*.png` | Bottom bar. |
 | `[sing]*.png` | Notes, lyrics and time bars, score box and rating popup. |
 | `[score]*.png` | Score screen bars, column and legend boxes. |

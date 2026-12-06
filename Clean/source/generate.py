@@ -61,6 +61,10 @@ BUTTONS = {
     "[main]button270x35.png": (270, 35),
     "[main]button290x28.png": (290, 28),
     "[main]button28x28.png": (28, 28),
+    "[main]button300x40.png": (300, 40),
+    "[main]button400x50.png": (400, 50),
+    "[main]button520x78.png": (520, 78),
+    "[main]button550x65.png": (550, 65),
     "[main]mainBar.png": (230, 40),
     "[main]mainBar330x35.png": (330, 35),
     "[main]mainBar200x40.png": (200, 40),
@@ -69,7 +73,8 @@ BUTTONS = {
     "[main]selectbg.png": (400, 40),
     "[main]selectbg606x35.png": (606, 35),
     "[main]selectbg400x35.png": (400, 35),
-    "[main]selectbg360x35.png": (360, 35),
+    "[main]selectbg270x35.png": (270, 35),
+    "[main]selectbg190x40.png": (190, 40),
     "[main]selectbg230x20.png": (230, 20),
 }
 
@@ -219,8 +224,22 @@ def write_menus():
 
     # Popup menus (song menu, jump-to): dark panel and rounded highlight.
     # rectangle.png replaces Modern's rectangle.jpg (saturated so that the
-    # Colorized type turns it into the accent color).
-    rounded_rect((64, 64), 16, fill=(40, 120, 230, 255)).save(OUT / "[helper]rectangle.png")
+    # Colorized type turns it into the accent color). It is drawn for the
+    # 220x25 rows of the song menu, so its corners are not stretched there.
+    rounded(220, 25, radius=6, color=(40, 120, 230), fill_alpha=255,
+            border=0).save(OUT / "[helper]rectangle.png")
+
+    # Party round screen (Colorized: the skin color sets the hue, the texture
+    # keeps its saturation and brightness). Round table header and round
+    # title in the accent color, table rows and round description as dark
+    # panels (GrayDark).
+    for fname, (width, height), color in [
+            ("[party]roundBG1.png", (330, 24), (40, 120, 230)),
+            ("[party]roundBG2.png", (330, 20), (44, 50, 62)),
+            ("[party]roundBG3.png", (300, 50), (40, 120, 230)),
+            ("[party]roundBG4.png", (700, 30), (44, 50, 62))]:
+        rounded(width, height, color=color, fill_alpha=255,
+                border=0).save(OUT / fname)
     for fname, size in [("[interface]dialog_backgroundtop.png", (800, 400)),
                         ("[interface]dialog_backgroundtop2.png", (800, 320))]:
         rounded_rect(size, 24, fill=(24, 28, 38, 245), outline=(70, 80, 100, 255),
