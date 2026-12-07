@@ -28,6 +28,12 @@ The collection also includes Modern, Deluxe, Neon, WorldPartyArgon, WorldPartyNe
 Modern has optional [Halloween](Halloween/README.md) and
 [Christmas](Christmas/PROVENANCE.md) skins. Select them in Options > Themes.
 
+## Optional themes
+
+**Clean**, by Bypus, is a dark widescreen theme with Midnight, Aurora, Ember
+and Forest skins. It uses Modern as its base. See the [Clean previews](https://ultrastar-ce.github.io/themes/?theme=Clean)
+and [provenance](Clean/PROVENANCE.md).
+
 ## Installing
 
 Copy this repository's contents into the `themes` directory of a USCE installation.
