@@ -179,3 +179,19 @@ We review theme changes through PRs. [USCE.md](USCE.md) explains testing,
 asset provenance and the community process. This collection brings together
 themes from several sources, including [UltraStar Deluxe Themes](https://github.com/UltraStar-Deluxe/Themes),
 and themes created for USCE. Each theme keeps its original credits and notices.
+
+## Selector arrows
+
+If a selector background has shaded ends, specify the width of **one end**
+as a percentage of the full texture width. For example, Modern uses 20 pixels
+on each side of a 400-pixel image.
+
+```ini
+[SelectArrowAreaPercent]
+SelectBG = 5
+```
+
+The key is the selector's `TexSBG` name. The arrows stay centered in the end
+sections as the row changes width. A selector can override the texture setting
+with `ArrowAreaPercent`. Use 0 for edge alignment on flat backgrounds.
+`ArrowW` and `ArrowH` still control artwork size.
