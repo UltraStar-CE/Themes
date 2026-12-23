@@ -195,3 +195,8 @@ The key is the selector's `TexSBG` name. The arrows stay centered in the end
 sections as the row changes width. A selector can override the texture setting
 with `ArrowAreaPercent`. Use 0 for edge alignment on flat backgrounds.
 `ArrowW` and `ArrowH` still control artwork size.
+
+On narrow fields, only transparent padding may extend past the edge. In
+`[Selection]`, set `ArrowPaddingPercent` to the transparent outer margin as a
+percentage of the arrow image width. Modern uses 20 for 4 pixels out of 20.
+Use 0 (the default) for artwork with no transparent margin.
